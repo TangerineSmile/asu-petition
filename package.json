@@ -1,0 +1,13 @@
+{
+  "name": "asu-petition",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "ADMIN_KEY": { "description": "进签名册用的密码，自己定，至少 20 个字符。只有 June 知道，不要发给任何人或任何 AI。" },
+      "DB": { "description": "签名册数据库，保持默认就行。" }
+    }
+  }
+}
